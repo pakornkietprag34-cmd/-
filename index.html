@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>มหาวิทยาลัยต่างประเทศที่น่าสนใจ</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+    transition:0.3s;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+header p{
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+section{
+    padding:50px 0;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+#toggleBtn{
+    margin-top:20px;
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#facc15;
+    font-weight:bold;
+}
+
+#extraInfo{
+    display:none;
+    margin-top:20px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#111827;
+    color:white;
+}
+
+.dark h2{
+    color:#93c5fd;
+}
+
+.dark .card{
+    background:#1f2937;
+    color:white;
+}
+
+.dark #extraInfo{
+    background:#1f2937;
+}
+
+.dark .btn{
+    background:#3b82f6;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>มหาวิทยาลัยต่างประเทศที่น่าสนใจ</h1>
+    <p>จัดทำโดย: นายปกรณ์เกียรติ ประมุข ชั้น 6/3 เลขที่ 15 </p>
+
+```
+<button id="toggleBtn" onclick="toggleDarkMode()">
+    🌙 เปลี่ยนโหมดสี
+</button>
+```
+
+</header>
+
+<section class="container">
+    <h2>เกี่ยวกับเว็บไซต์</h2>
+
+```
+<p>
+    เว็บไซต์นี้รวบรวมข้อมูลเบื้องต้นของมหาวิทยาลัยชั้นนำจากหลายประเทศ
+    เพื่อช่วยให้นักเรียนที่สนใจศึกษาต่อต่างประเทศสามารถเปรียบเทียบและ
+    เข้าถึงเว็บไซต์ทางการได้สะดวกมากขึ้น
+</p>
+```
+
+</section>
+
+<section class="container">
+    <h2>มหาวิทยาลัยที่แนะนำ</h2>
+
+```
+<div class="card-grid">
+
+    <div class="card">
+        <h3>MIT</h3>
+        <p>
+            Massachusetts Institute of Technology (USA)
+            โดดเด่นด้านวิศวกรรมศาสตร์ วิทยาศาสตร์ และเทคโนโลยี
+        </p>
+        <a class="btn" href="https://www.mit.edu" target="_blank">
+            Official Website
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Stanford University</h3>
+        <p>
+            มหาวิทยาลัยชั้นนำใน Silicon Valley
+            มีชื่อเสียงด้านนวัตกรรมและธุรกิจ
+        </p>
+        <a class="btn" href="https://www.stanford.edu" target="_blank">
+            Official Website
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>University of Oxford</h3>
+        <p>
+            มหาวิทยาลัยเก่าแก่ที่สุดในโลกที่ใช้ภาษาอังกฤษ
+            ตั้งอยู่ในสหราชอาณาจักร
+        </p>
+        <a class="btn" href="https://www.ox.ac.uk" target="_blank">
+            Official Website
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>University of Cambridge</h3>
+        <p>
+            หนึ่งในมหาวิทยาลัยที่มีชื่อเสียงที่สุดของโลก
+            และมีผลงานวิจัยระดับแนวหน้า
+        </p>
+        <a class="btn" href="https://www.cam.ac.uk" target="_blank">
+            Official Website
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Institute of Science Tokyo</h3>
+        <p>
+            มหาวิทยาลัยชั้นนำด้านวิทยาศาสตร์และวิศวกรรมศาสตร์ของญี่ปุ่น
+        </p>
+        <a class="btn" href="https://www.isct.ac.jp/en" target="_blank">
+            Official Website
+        </a>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section class="container">
+    <h2>ข้อมูลเพิ่มเติม</h2>
+
+```
+<button class="btn" onclick="showInfo()">
+    แสดง / ซ่อนข้อมูล
+</button>
+
+<div id="extraInfo">
+    <p>
+        การเลือกมหาวิทยาลัยควรพิจารณาจากหลักสูตร ค่าใช้จ่าย
+        ทุนการศึกษา สถานที่ตั้ง และเป้าหมายในอนาคตของผู้เรียน
+    </p>
+</div>
+```
+
+</section>
+
+<section class="container">
+    <h2>เหตุผลที่เลือกมหาวิทยาลัยเหล่านี้</h2>
+
+```
+<p>
+    มหาวิทยาลัยที่นำเสนอมีชื่อเสียงระดับโลก มีคุณภาพทางการศึกษา
+    สูง และเป็นเป้าหมายของนักเรียนจำนวนมากที่ต้องการศึกษาต่อต่างประเทศ
+    โดยแต่ละแห่งมีจุดเด่นแตกต่างกันทั้งด้านวิทยาศาสตร์ เทคโนโลยี
+    ธุรกิจ และงานวิจัย
+</p>
+```
+
+</section>
+
+<footer>
+    <p>
+        เว็บไซต์นี้จัดทำเพื่อการศึกษา
+    </p>
+
+```
+<p>
+    แหล่งข้อมูล:
+    เว็บไซต์ทางการของแต่ละมหาวิทยาลัย
+</p>
+```
+
+</footer>
+
+<script>
+
+function showInfo(){
+    let info = document.getElementById("extraInfo");
+
+    if(info.style.display === "block"){
+        info.style.display = "none";
+    }
+    else{
+        info.style.display = "block";
+    }
+}
+
+function toggleDarkMode(){
+    document.body.classList.toggle("dark");
+}
+
+</script>
+
+</body>
+</html>
